@@ -4,7 +4,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:6d28d9,100:7c3aed&height=220&section=header&text=AVA%20MT&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Ensino%20em%20agricultura%20sustentável&descAlignY=60&descSize=18" width="100%" alt="AVA MT"/>
 
-**Por Nathália Carvalho** · Bióloga + Desenvolvedora Fullstack
+**Por Nathália Carvalho** · Bióloga + Engenheira de Software
 
 </div>
 
@@ -58,7 +58,7 @@ Conheça a plataforma pública em [ava.filhosdestesolo.com.br](https://ava.filho
 
 ## 8. Sobre a autora
 
-Sou Nathália Carvalho, desenvolvedora fullstack com automação e IA em produção e bióloga pela UERJ. Na Territorialize, liderei a equipe júnior de automação e IA. Veja meus outros projetos no [portfólio](https://nathycarvalhodev.github.io/) e no [GitHub](https://github.com/nathycarvalhodev).
+Sou Nathália Carvalho, engenheira de software e desenvolvedora fullstack com automação e IA em produção e bióloga pela UERJ. Na Territorialize, liderei a equipe júnior de automação e IA. Veja meus outros projetos no [portfólio](https://nathycarvalhodev.github.io/) e no [GitHub](https://github.com/nathycarvalhodev).
 
 ## O que eu fiz neste projeto
 

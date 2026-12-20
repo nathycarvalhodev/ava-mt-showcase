@@ -4,7 +4,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:6d28d9,100:7c3aed&height=220&section=header&text=AVA%20MT&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Sustainable%20agriculture%20learning&descAlignY=60&descSize=18" width="100%" alt="AVA MT"/>
 
-**By Nathália Carvalho** · Biologist + Fullstack Developer
+**By Nathália Carvalho** · Biologist + Software Engineer
 
 </div>
 
@@ -58,7 +58,7 @@ Visit the public platform at [ava.filhosdestesolo.com.br](https://ava.filhosdest
 
 ## 8. About the author
 
-I am Nathália Carvalho, a fullstack developer working with automation and AI in production and a biologist from UERJ. At Territorialize, I led the junior automation and AI team. See my other projects in my [portfolio](https://nathycarvalhodev.github.io/) and on [GitHub](https://github.com/nathycarvalhodev).
+I am Nathália Carvalho, a software engineer and fullstack developer working with automation and AI in production and a biologist from UERJ. At Territorialize, I led the junior automation and AI team. See my other projects in my [portfolio](https://nathycarvalhodev.github.io/) and on [GitHub](https://github.com/nathycarvalhodev).
 
 ## What I did on this project
 
