@@ -59,3 +59,14 @@ Visit the public platform at [ava.filhosdestesolo.com.br](https://ava.filhosdest
 ## 8. About the author
 
 I am Nathália Carvalho, a fullstack developer working with automation and AI in production and a biologist from UERJ. At Territorialize, I led the junior automation and AI team. See my other projects in my [portfolio](https://nathycarvalhodev.github.io/) and on [GitHub](https://github.com/nathycarvalhodev).
+
+## What I did on this project
+
+At Territorialize, I led the junior team and guided the platform design, the organization of the learning modules, the documentation and the training for the people who use it. My work combined development, AI automation in support and my Biology degree to understand the sustainable agriculture content.
+
+## Project presentation
+
+Download the full presentation, with the problem, the solution, the features and the impact:
+
+- [Baixar apresentação PT](https://nathycarvalhodev.github.io/slides/ava-mt.pdf.b64)
+- [Download presentation EN](https://nathycarvalhodev.github.io/slides/ava-mt-en.pdf.b64)

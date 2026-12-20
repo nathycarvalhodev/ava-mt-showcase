@@ -59,3 +59,14 @@ Conheça a plataforma pública em [ava.filhosdestesolo.com.br](https://ava.filho
 ## 8. Sobre a autora
 
 Sou Nathália Carvalho, desenvolvedora fullstack com automação e IA em produção e bióloga pela UERJ. Na Territorialize, liderei a equipe júnior de automação e IA. Veja meus outros projetos no [portfólio](https://nathycarvalhodev.github.io/) e no [GitHub](https://github.com/nathycarvalhodev).
+
+## O que eu fiz neste projeto
+
+Na Territorialize, liderei a equipe júnior e conduzi o desenho da plataforma, a organização dos módulos de ensino, a documentação e o treinamento de quem usa. Meu trabalho uniu desenvolvimento, automação com IA no suporte e minha formação em Biologia para entender o conteúdo de agricultura sustentável.
+
+## Apresentação do projeto
+
+Baixe a apresentação completa, com problema, solução, funcionalidades e impacto:
+
+- [Baixar apresentação PT](https://nathycarvalhodev.github.io/slides/ava-mt.pdf.b64)
+- [Download presentation EN](https://nathycarvalhodev.github.io/slides/ava-mt-en.pdf.b64)
